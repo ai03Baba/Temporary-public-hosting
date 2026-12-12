@@ -109,42 +109,7 @@ try { lang = localStorage.getItem("ec4-lang") === "ar" ? "ar" : "en"; } catch (e
 const L = a => a[lang === "ar" ? 1 : 0];
 
 // ---------- architectural line drawings for experience ----------
-function elev(k) {
-  const S = 'stroke="currentColor" fill="none"';
-  const A = 'stroke="#c6a46a" fill="none"';
-  let g = `<path d="M10 188H310" ${S} stroke-width="1.2"/>`;
-  const rows = (x, y, w, n, gap) => { let s = ""; for (let i = 0; i < n; i++) s += `M${x} ${y + i * gap}H${x + w}`; return s; };
-  if (k === "tower") {
-    g += `<path d="M130 188V40L160 22L190 40V188Z" ${S} stroke-width="1.2"/><path d="M${rows(130, 50, 60, 14, 10)}" ${S} stroke-opacity=".35"/><path d="M160 22V8M150 40H170" ${A} stroke-width="1.2"/><path d="M90 188V140H130M190 140H230V188" ${S} stroke-opacity=".6"/>`;
-  }
-  if (k === "block") {
-    g += `<rect x="40" y="80" width="240" height="108" ${S} stroke-width="1.2"/><path d="M${rows(40, 101, 240, 4, 21.5)}" ${S} stroke-opacity=".35"/>`;
-    for (let i = 0; i < 10; i++) g += `<rect x="${50 + i * 23}" y="86" width="13" height="10" ${S} stroke-opacity=".5"/>`;
-    g += `<path d="M40 80H280" ${A} stroke-width="1.4"/>`;
-  }
-  if (k === "villas") {
-    for (let i = 0; i < 4; i++) { const x = 22 + i * 72; g += `<path d="M${x} 188V130H${x + 58}V188M${x - 6} 132L${x + 29} 104L${x + 64} 132" ${S} stroke-width="1.2"/><rect x="${x + 22}" y="160" width="14" height="28" ${S} stroke-opacity=".5"/><rect x="${x + 8}" y="142" width="10" height="10" ${S} stroke-opacity=".5"/><rect x="${x + 40}" y="142" width="10" height="10" ${S} stroke-opacity=".5"/>`; }
-    g += `<path d="M14 188c20-30 30-30 8-60" ${A} stroke-opacity=".7"/>`;
-  }
-  if (k === "police") {
-    g += `<rect x="50" y="96" width="220" height="92" ${S} stroke-width="1.2"/><path d="M40 96H280" ${S} stroke-width="2"/><path d="M130 188V150H190V188M120 150H200" ${S}/>`;
-    for (let i = 0; i < 5; i++) g += `<path d="M${68 + i * 44} 110V140" ${S} stroke-opacity=".45"/>`;
-    g += `<path d="M240 96V40" ${S}/><path d="M240 42h28v16h-28" ${A} stroke-width="1.2"/>`;
-  }
-  if (k === "prison") {
-    g += `<path d="M20 188V150H300V188" ${S} stroke-width="1.2"/><path d="M20 150V140M300 150V140" ${S}/>`;
-    for (let i = 0; i < 27; i++) g += `<path d="M${24 + i * 10.4} 150V140" ${S} stroke-opacity=".3"/>`;
-    g += `<rect x="90" y="96" width="140" height="54" ${S} stroke-width="1.2"/>`;
-    for (let i = 0; i < 9; i++) g += `<path d="M${104 + i * 14} 108V128" ${S} stroke-opacity=".45"/>`;
-    g += `<path d="M36 150V70H56V150M30 70H62L46 58Z" ${S} stroke-width="1.2"/><circle cx="46" cy="82" r="3" ${A}/>`;
-  }
-  if (k === "fuel") {
-    g += `<path d="M40 70H230V84H40Z" ${S} stroke-width="1.2"/><path d="M40 70H230" ${A} stroke-width="1.6"/><path d="M70 84V188M200 84V188" ${S}/>`;
-    for (let i = 0; i < 3; i++) g += `<rect x="${96 + i * 30}" y="148" width="16" height="40" ${S}/><path d="M${100 + i * 30} 156h8" ${S} stroke-opacity=".5"/>`;
-    g += `<rect x="248" y="120" width="52" height="68" ${S} stroke-width="1.2"/><path d="M256 132h36M256 144h36" ${S} stroke-opacity=".45"/>`;
-  }
-  return `<svg viewBox="0 0 320 200" aria-hidden="true">${g}</svg>`;
-}
+const photo = e => `<img src="assets/exp/${e.k}.svg" width="800" height="500" loading="lazy" decoding="async" alt="${L(e.t)}">`;
 
 const appIcon = real => real
   ? `<svg class="ico" viewBox="0 0 64 64"><rect x=".5" y=".5" width="63" height="63" rx="3" fill="none" stroke="#c6a46a" stroke-opacity=".5"/><rect x="10" y="22" width="18" height="18" fill="none" stroke="#e2c899" stroke-width="1.5"/><path d="M31 31h6m-3-3 3 3-3 3" stroke="#fff" stroke-width="1.4" fill="none"/><path d="M47 18l10 5v12l-10 5-10-5V23z" fill="none" stroke="#c6a46a" stroke-width="1.5"/><path d="M37 23l10 5 10-5M47 28v12" stroke="#c6a46a" stroke-width="1.5" fill="none"/></svg>`
@@ -153,7 +118,7 @@ const appIcon = real => real
 function render() {
   $("#disc").innerHTML = D.disc.map(s => `<article class="dr rv in"><div><h3><span class="ic">${I[s.i]}</span>${L(s.t)}</h3>${s.core ? `<span class="core">${lang === "ar" ? "التخصص الأساسي" : "Core discipline"}</span>` : ""}</div><p>${L(s.d)}</p><ul>${s.l.map(x => `<li>${L(x)}</li>`).join("")}</ul></article>`).join("");
   $("#sec").innerHTML = D.sectors.map(s => `<li${s.hi ? ' class="hi"' : ""}><b>${L(s.t)}</b><span>${L(s.d)}</span></li>`).join("");
-  $("#exp").innerHTML = D.exp.map(e => `<article class="ex">${elev(e.k)}<div class="loc">${L(e.loc)}</div><h3>${L(e.t)}</h3><p>${L(e.d)}</p></article>`).join("");
+  $("#exp").innerHTML = D.exp.map(e => `<article class="ex">${photo(e)}<div class="loc">${L(e.loc)}</div><h3>${L(e.t)}</h3><p>${L(e.d)}</p></article>`).join("");
   $("#steps").innerHTML = D.steps.map(s => `<li><b>${L(s[0])}</b><span>${L(s[1])}</span></li>`).join("");
   $("#apps").innerHTML = D.apps.map(a => `<article class="app${a.real ? " real" : " sample"}"><span class="badge">${a.real ? (lang === "ar" ? "على متجر أوتوديسك" : "On the Autodesk App Store") : (lang === "ar" ? "نموذج" : "Sample")}</span>${appIcon(a.real)}<h3 dir="ltr">${a.t}</h3><p>${L(a.d)}</p><div class="af"><span class="price">${a.p}</span><span dir="ltr">${a.v}</span></div></article>`).join("");
   $("#artlist").innerHTML = [...document.querySelectorAll(".ann text")].map(t => `<li>${t.textContent}</li>`).join("");

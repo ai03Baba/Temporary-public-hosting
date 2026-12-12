@@ -144,7 +144,9 @@ html[dir=rtl] .sec-list b{font-family:var(--ar)}
 @media(max-width:600px){.exp{grid-template-columns:minmax(0,1fr)}}
 .ex{background:var(--paper2);padding:28px 28px 32px;display:flex;flex-direction:column;transition:background .3s}
 .ex:hover{background:var(--paper)}
-.ex svg{width:100%;height:auto;aspect-ratio:16/10;color:var(--ink);margin-bottom:22px}
+.ex img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;margin-bottom:22px}
+:root[data-theme=dark] .ex img{filter:invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ex img{filter:invert(1)}}
 .ex .loc{font-size:14px;color:var(--mute);margin-bottom:6px}
 .ex h3{font-size:22px;margin-bottom:10px}
 .ex p{color:var(--mute);font-size:15px;margin:0}
