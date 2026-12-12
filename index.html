@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ehab Consultant website v4</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect width=%2748%27 height=%2748%27 rx=%276%27 fill=%27%230b0d12%27/%3E%3Cpath d=%27M42 6H6V42H42V37H11V11H42Z%27 fill=%27%23c6a46a%27/%3E%3Crect x=%2711%27 y=%2721.5%27 width=%2715%27 height=%275%27 fill=%27%23fff%27/%3E%3Cpath d=%27M33 19l5 5-5 5-5-5z%27 fill=%27%23e2c899%27/%3E%3C/svg%3E">
+<meta name="claude:search" content="A premium website for an electrical engineering consultancy that designs electrical, ICT, security and low-current systems for buildings. A dark hero holds a detailed animated section drawing of a building with power, lighting, lightning protection, fire alarm, data, CCTV, access control, IPTV and a basement plant room, followed by disciplines, sectors, project experience, process, Revit apps, founder profile, contact and a privacy policy. It switches between English and Arabic. Similar to a top-tier engineering firm or company profile site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="bar">
+    <a class="logo" href="#home" aria-label="Ehab Consultant, home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M42 6H6V42H42V37H11V11H42Z" fill="#c6a46a"/><rect x="11" y="21.5" width="15" height="5" fill="currentColor"/><path d="M33 19l5 5-5 5-5-5z" fill="#e2c899"/></svg>
+      <span class="wm"><b><span data-i="brand.a">Ehab</span> <span class="wm2" data-i="brand.b">Consultant</span></b><small data-i="brand.sub">Electrical Engineering</small></span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="#disciplines" data-i="nav.svc">Disciplines</a>
+      <a href="#sectors" data-i="nav.sec">Sectors</a>
+      <a href="#experience" data-i="nav.exp">Experience</a>
+      <a href="#software" data-i="nav.apps">Software</a>
+      <a href="#founder" data-i="nav.about">Founder</a>
+      <a href="#contact" data-i="nav.contact">Contact</a>
+    </nav>
+    <button id="lang" class="lang" type="button" aria-label="Switch language">العربية</button>
+    <button id="burger" class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span class="rule"></span><span data-i="hero.k">Electrical · ICT · Security · Low current</span></p>
+      <h1 data-i="hero.t">Electrical engineering for buildings that cannot afford to fail.</h1>
+      <p class="lead" data-i="hero.l">We design the power, networks, security and low-current systems behind the region's most demanding buildings, from correctional facilities and police headquarters to towers and hospitals, and coordinate every one of them in Revit before it reaches site.</p>
+      <div class="ctas">
+        <a class="btn" href="#contact" data-i="cta.1">Discuss a project</a>
+        <a class="btn line" href="#disciplines" data-i="cta.2">Our disciplines</a>
+      </div>
+    </div>
+    <figure class="art">
+      <svg id="sys" viewBox="0 0 960 640" role="img" aria-label="Section drawing of a building showing its electrical, ICT, security and low-current systems">
+        <defs>
+          <radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#c6a46a" stop-opacity=".16"/><stop offset="1" stop-color="#c6a46a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171c27"/><stop offset="1" stop-color="#11151d"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9bf" stop-opacity=".42"/><stop offset="1" stop-color="#ffe9bf" stop-opacity="0"/></linearGradient>
+          <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b7fa0"/><stop offset="1" stop-color="#11324a"/></linearGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d2a3c"/><stop offset=".5" stop-color="#2a3d55"/><stop offset="1" stop-color="#18222f"/></linearGradient>
+          <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd4e6" stop-opacity=".35"/><stop offset="1" stop-color="#5fd4e6" stop-opacity="0"/></linearGradient>
+          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" stroke="#20242d" stroke-width="2"/></pattern>
+          <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+        </defs>
+        <rect width="960" height="640" fill="url(#grid)"/>
+        <ellipse cx="480" cy="300" rx="440" ry="300" fill="url(#halo)"/>
+
+        <!-- earth -->
+        <rect x="0" y="520" width="960" height="120" fill="#0c0e13"/>
+        <rect x="0" y="520" width="960" height="120" fill="url(#hatch)"/>
+        <!-- shell -->
+        <polygon points="220,112 250,94 770,94 740,112" fill="#2a3140"/>
+        <polygon points="740,112 770,94 770,494 740,512" fill="#0e1219"/>
+        <g stroke="#1c2330" stroke-width="1"><path d="M752 106V506M762 100V500"/></g>
+        <rect x="220" y="112" width="520" height="400" fill="url(#wall)"/>
+        <rect x="220" y="520" width="520" height="84" fill="#10131a"/>
+        <g fill="url(#glass)"><rect x="726" y="122" width="12" height="68"/><rect x="726" y="202" width="12" height="68"/><rect x="726" y="282" width="12" height="68"/><rect x="726" y="362" width="12" height="68"/></g>
+        <rect x="724" y="442" width="16" height="70" fill="#22344a"/><path d="M732 442V512" stroke="#3b5576"/>
+        <!-- slabs -->
+        <g fill="#262c38"><rect x="216" y="112" width="528" height="8"/><rect x="216" y="192" width="528" height="8"/><rect x="216" y="272" width="528" height="8"/><rect x="216" y="352" width="528" height="8"/><rect x="216" y="432" width="528" height="8"/><rect x="40" y="512" width="880" height="8"/><rect x="216" y="600" width="528" height="8"/></g>
+        <g stroke="#4b5468" stroke-width="1"><path d="M216 112H744M216 192H744M216 272H744M216 352H744M216 432H744M40 512H920M216 600H744"/></g>
+        <path d="M220 520V604M740 520V604" stroke="#2f3646" stroke-width="4"/>
+
+        <!-- riser -->
+        <rect x="232" y="120" width="44" height="480" fill="#0c0f15"/>
+        <rect x="240" y="116" width="8" height="486" fill="#7d6640"/>
+        <path class="flow f-p" d="M244 600V118"/>
+        <rect x="256" y="120" width="3" height="480" fill="#2a6e7a"/>
+        <path class="flow f-d" d="M257.5 120V600"/>
+        <rect x="266" y="120" width="2" height="480" fill="#7a2b28"/>
+
+        <!-- trays -->
+        <g stroke="#7d6640" stroke-width="3"><path d="M276 128H716M276 208H716M276 288H716M276 368H716M276 448H716M276 528H716"/></g>
+        <g stroke="#2a6e7a" stroke-width="1.5"><path d="M276 134H716M276 214H716M276 294H716M276 374H716M276 454H716"/></g>
+        <g class="flow f-p"><path d="M276 128H716"/><path d="M276 208H716"/><path d="M276 288H716"/><path d="M276 368H716"/><path d="M276 448H716"/><path d="M276 528H716"/></g>
+
+        <!-- roof: lightning protection, dish -->
+        <path d="M232 104H730" stroke="#c6a46a" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <g stroke="#e8e2d4" stroke-width="2.5"><path d="M300 100V48M680 100V48"/></g>
+        <g fill="#c6a46a"><path d="M300 38l-4 12h8z"/><path d="M680 38l-4 12h8z"/></g>
+        <g fill="#2f3646"><rect x="293" y="98" width="14" height="4"/><rect x="673" y="98" width="14" height="4"/></g>
+        <path d="M540 94V80" stroke="#cfd5df" stroke-width="2.5"/><path d="M520 78a24 24 0 0 0 40-16z" fill="#cfd5df"/><path d="M540 70l12-9" stroke="#11151d" stroke-width="2"/>
+        <path d="M212 104V600" stroke="#c6a46a" stroke-width="1.4"/><path d="M776 98V512H820V600" fill="none" stroke="#c6a46a" stroke-width="1.4"/>
+        <g stroke="#c6a46a" stroke-width="1.4"><path d="M204 600H220M207 606H217M210 612H214"/><path d="M812 600H828M815 606H825M818 612H822"/></g>
+        <path class="bolt" d="M300 30l-8 18h7l-5 14" fill="none" stroke="#ffe9bf" stroke-width="1.6"/>
+
+        <!-- level 5: office, lighting, wifi -->
+        <g fill="url(#glow)"><polygon points="342,144 316,192 404,192 378,144"/><polygon points="462,144 436,192 524,192 498,144"/><polygon points="602,144 576,192 664,192 638,144"/></g>
+        <g stroke="#8a93a6" stroke-width="1"><path d="M360 136V142M480 136V142M620 136V142"/></g>
+        <g fill="#fff3d6"><rect x="340" y="141" width="40" height="3.5" rx="1.5"/><rect x="460" y="141" width="40" height="3.5" rx="1.5"/><rect x="600" y="141" width="40" height="3.5" rx="1.5"/></g>
+        <g fill="#2a3140"><rect x="330" y="176" width="64" height="3"/><rect x="450" y="176" width="64" height="3"/><rect x="590" y="176" width="64" height="3"/></g>
+        <g fill="#3a4357"><rect x="346" y="164" width="14" height="10" rx="1"/><rect x="368" y="164" width="14" height="10" rx="1"/><rect x="466" y="164" width="14" height="10" rx="1"/><rect x="488" y="164" width="14" height="10" rx="1"/><rect x="606" y="164" width="14" height="10" rx="1"/><rect x="628" y="164" width="14" height="10" rx="1"/></g>
+        <g stroke="#2a3140" stroke-width="2"><path d="M334 179V192M390 179V192M454 179V192M510 179V192M594 179V192M650 179V192"/></g>
+        <ellipse cx="548" cy="123" rx="9" ry="3" fill="#e6e9ef"/>
+        <g class="wifi" fill="none" stroke="#5fd4e6" stroke-width="1.4" stroke-linecap="round"><path class="w1" d="M542 130a8 5 0 0 0 12 0"/><path class="w2" d="M537 133a14 8 0 0 0 22 0"/><path class="w3" d="M532 136a20 11 0 0 0 32 0"/></g>
+
+        <!-- level 4: room, IPTV, PA -->
+        <circle cx="330" cy="205" r="6" fill="#e6e9ef"/><circle cx="330" cy="205" r="2.5" fill="#11151d"/>
+        <g class="pa" fill="none" stroke="#e6e9ef" stroke-opacity=".5"><path d="M322 214a10 8 0 0 0 16 0"/><path d="M318 219a16 12 0 0 0 24 0"/></g>
+        <circle cx="460" cy="204" r="4.5" fill="#e6e9ef"/><circle cx="460" cy="204" r="1.6" fill="#ff5a4f"/>
+        <rect x="380" y="250" width="110" height="14" rx="3" fill="#2a3140"/><rect x="380" y="236" width="8" height="28" rx="2" fill="#3a4357"/><rect x="394" y="244" width="28" height="7" rx="3" fill="#cfd5df"/>
+        <rect x="560" y="222" width="64" height="36" rx="2" fill="#0a0c10"/><rect class="tv" x="563" y="225" width="58" height="30" fill="url(#scr)"/>
+        <path d="M570 248l10-9 8 6 10-12 16 15z" fill="#5fd4e6" fill-opacity=".35"/><rect x="588" y="258" width="8" height="10" fill="#2a3140"/>
+        <rect x="610" y="252" width="80" height="20" fill="#1c2129"/>
+
+        <!-- level 3: security control room, clock -->
+        <rect x="414" y="288" width="152" height="54" rx="2" fill="#0a0c10"/>
+        <g class="wall"><rect x="418" y="292" width="46" height="23" fill="url(#scr)"/><rect x="467" y="292" width="46" height="23" fill="#1f5068"/><rect x="516" y="292" width="46" height="23" fill="url(#scr)"/><rect x="418" y="317" width="46" height="21" fill="#1a4559"/><rect x="467" y="317" width="46" height="21" fill="url(#scr)"/><rect x="516" y="317" width="46" height="21" fill="#1f5068"/></g>
+        <g fill="#5fd4e6" fill-opacity=".45"><rect x="424" y="304" width="10" height="7"/><rect x="530" y="298" width="16" height="10"/><rect x="476" y="324" width="22" height="9"/><circle cx="446" cy="326" r="4"/></g>
+        <polygon points="430,352 444,340 536,340 550,352" fill="#2a3140"/><rect x="474" y="333" width="30" height="7" rx="1" fill="#3a4357"/>
+        <circle cx="662" cy="318" r="13" fill="#e6e9ef"/><circle cx="662" cy="318" r="10.5" fill="none" stroke="#c9ced8"/>
+        <g stroke="#11151d" stroke-width="1.8" stroke-linecap="round"><path class="hand" d="M662 318V310"/><path d="M662 318l6 3"/></g>
+        <circle cx="330" cy="284" r="4.5" fill="#e6e9ef"/><circle cx="330" cy="284" r="1.6" fill="#ff5a4f"/>
+
+        <!-- level 2: fire alarm corridor -->
+        <g fill="#1c2129" stroke="#2f3646"><rect x="420" y="384" width="30" height="48"/><rect x="510" y="384" width="30" height="48"/><rect x="600" y="384" width="30" height="48"/></g>
+        <g fill="#c6a46a"><circle cx="444" cy="410" r="1.5"/><circle cx="534" cy="410" r="1.5"/><circle cx="624" cy="410" r="1.5"/></g>
+        <g><circle cx="360" cy="364" r="4.5" fill="#e6e9ef"/><circle cx="480" cy="364" r="4.5" fill="#e6e9ef"/><circle cx="600" cy="364" r="4.5" fill="#e6e9ef"/></g>
+        <g fill="#ff5a4f"><circle cx="360" cy="364" r="1.6"/><circle cx="480" cy="364" r="1.6"/><circle cx="600" cy="364" r="1.6"/></g>
+        <rect x="294" y="392" width="12" height="12" rx="1.5" fill="#d8453b"/><rect x="297" y="395" width="6" height="6" fill="#f3d1cd"/>
+        <rect x="684" y="380" width="12" height="16" rx="2" fill="#d8453b"/><circle class="beacon" cx="690" cy="378" r="5" fill="#ff5a4f"/>
+        <path d="M268 368H294M268 398H294" stroke="#7a2b28" stroke-width="1.5"/>
+
+        <!-- ground floor: lobby, queue, access control, CCTV -->
+        <rect x="296" y="452" width="56" height="30" rx="2" fill="#0a0c10"/><rect x="299" y="455" width="50" height="24" fill="#123247"/>
+        <text x="324" y="472" text-anchor="middle" class="qn">A 017</text>
+        <rect x="364" y="478" width="16" height="34" rx="2" fill="#3a4357"/><rect x="367" y="482" width="10" height="8" fill="#5fd4e6" fill-opacity=".6"/>
+        <g fill="#cfd5df"><rect x="604" y="478" width="8" height="34" rx="2"/><rect x="644" y="478" width="8" height="34" rx="2"/></g>
+        <g stroke="#cfd5df" stroke-width="2.5"><path d="M612 490H630M652 490H668"/></g>
+        <rect x="592" y="480" width="8" height="13" rx="1.5" fill="#5fd4e6"/><circle class="led" cx="596" cy="484" r="1.6" fill="#7dff9d"/>
+        <path d="M672 440a10 9 0 0 0 20 0z" fill="#e6e9ef"/><circle cx="682" cy="444" r="3" fill="#11151d"/>
+        <rect x="742" y="446" width="10" height="4" fill="#cfd5df"/><rect x="748" y="444" width="24" height="10" rx="3" fill="#e6e9ef"/><circle cx="770" cy="449" r="2.5" fill="#11151d"/>
+        <polygon class="cone" points="770,452 790,512 820,512" fill="url(#cone)"/>
+        <g fill="#2a3140"><circle cx="480" cy="478" r="6"/><rect x="474" y="486" width="12" height="26" rx="4"/><circle cx="530" cy="482" r="5.5"/><rect x="525" y="489" width="11" height="23" rx="4"/></g>
+
+        <!-- basement: MDB, generator, UPS, racks -->
+        <rect x="290" y="538" width="82" height="62" rx="2" fill="#1a1f29" stroke="#c6a46a" stroke-opacity=".7"/>
+        <g fill="#c6a46a" fill-opacity=".75"><rect x="298" y="548" width="66" height="3"/><rect x="298" y="558" width="66" height="3"/><rect x="298" y="568" width="66" height="3"/><rect x="298" y="578" width="66" height="3"/></g>
+        <g fill="#0c0f15"><rect x="330" y="538" width="2" height="62"/></g>
+        <circle class="led" cx="362" cy="590" r="2" fill="#ffe9bf"/>
+        <rect x="392" y="556" width="88" height="44" rx="6" fill="#cfd5df"/><rect x="392" y="592" width="88" height="8" fill="#9aa2b1"/>
+        <g fill="#2a3140"><rect x="402" y="566" width="30" height="3"/><rect x="402" y="573" width="30" height="3"/><rect x="402" y="580" width="30" height="3"/></g>
+        <circle cx="460" cy="574" r="8" fill="none" stroke="#2a3140" stroke-width="2"/>
+        <path d="M470 556V530" stroke="#3a4357" stroke-width="5"/>
+        <rect x="500" y="548" width="34" height="52" rx="2" fill="#2a3140"/><rect x="506" y="556" width="22" height="9" fill="#5fd4e6" fill-opacity=".5"/><circle class="led" cx="517" cy="576" r="2" fill="#7dff9d"/>
+        <g fill="#0a0c10" stroke="#2f3646"><rect x="560" y="532" width="34" height="68"/><rect x="600" y="532" width="34" height="68"/><rect x="640" y="532" width="34" height="68"/><rect x="680" y="532" width="34" height="68"/></g>
+        <g id="leds"></g>
+
+        <!-- annotations -->
+        <g class="ann">
+          <g class="dots"><circle cx="300" cy="50" r="2.6"/><circle cx="244" cy="160" r="2.6"/><circle cx="330" cy="212" r="2.6"/><circle cx="300" cy="398" r="2.6"/><circle cx="300" cy="467" r="2.6"/><circle cx="290" cy="569" r="2.6"/><circle cx="548" cy="126" r="2.6"/><circle cx="640" cy="172" r="2.6"/><circle cx="624" cy="240" r="2.6"/><circle cx="566" cy="300" r="2.6"/><circle cx="675" cy="322" r="2.6"/><circle cx="772" cy="449" r="2.6"/><circle cx="652" cy="492" r="2.6"/><circle cx="714" cy="566" r="2.6"/><circle cx="436" cy="600" r="2.6"/><circle cx="517" cy="600" r="2.6"/><circle cx="212" cy="606" r="2.6"/></g>
+          <path d="M300 50H196M244 160H196M330 212V226H196M300 398H196M300 467H196M290 569H196M548 126V146H804M640 172H804M624 240H804M566 300H804M675 322V326H804M772 449L796 436H804M652 492H804M714 566H804M436 600V612M517 600V612M212 606V612"/>
+          <text x="190" y="54" text-anchor="end" data-i="a.lp">Lightning protection</text>
+          <text x="190" y="164" text-anchor="end" data-i="a.riser">Busbar riser</text>
+          <text x="190" y="230" text-anchor="end" data-i="a.pa">Public address</text>
+          <text x="190" y="402" text-anchor="end" data-i="a.fa">Fire alarm</text>
+          <text x="190" y="471" text-anchor="end" data-i="a.q">Queue management</text>
+          <text x="190" y="573" text-anchor="end" data-i="a.mdb">Main switchboard</text>
+          <text x="810" y="150" data-i="a.wifi">Wi-Fi and data</text>
+          <text x="810" y="176" data-i="a.light">Lighting</text>
+          <text x="810" y="244" data-i="a.iptv">IPTV</text>
+          <text x="810" y="304" data-i="a.sec">Security control room</text>
+          <text x="810" y="330" data-i="a.clock">Clock system</text>
+          <text x="810" y="440" data-i="a.cctv">CCTV</text>
+          <text x="810" y="496" data-i="a.ac">Access control</text>
+          <text x="810" y="570" data-i="a.dc">Data centre</text>
+          <text x="436" y="630" text-anchor="middle" data-i="a.gen">Generator</text>
+          <text x="517" y="630" text-anchor="middle" data-i="a.ups">UPS</text>
+          <text x="212" y="630" text-anchor="middle" data-i="a.earth">Earthing</text>
+        </g>
+      </svg>
+      <ul class="art-list" id="artlist"></ul>
+    </figure>
+  </div>
+  <div class="stats">
+    <div><b>24+</b><span data-i="st.1">years designing and supervising electrical works</span></div>
+    <div><b>4</b><span data-i="st.2">countries: UAE, Qatar, Saudi Arabia and Egypt</span></div>
+    <div><b data-i="st.3b">Certified</b><span data-i="st.3">Autodesk Certified Professional in Revit MEP</span></div>
+    <div><b>4</b><span data-i="st.4">Revit add-ins published on the Autodesk App Store</span></div>
+  </div>
+</section>
+
+<section class="band paper statement">
+  <div class="wrap">
+    <p class="big rv" data-i="stm.p">We design the systems people never notice until they fail: the power that never drops, the camera that never blinks, the alarm that sounds at the right second.</p>
+    <p class="stm-sub rv" data-i="stm.s">Ehab Consultant is an electrical engineering practice based in Abu Dhabi. We take projects from concept to commissioning, and we deliver every design as a coordinated Revit model.</p>
+  </div>
+</section>
+
+<section class="band paper" id="disciplines">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 data-i="d.t">Four disciplines, engineered as one system</h2>
+      <p data-i="d.l">Power feeds the network, the network carries security and low current, and all of it has to keep working when the building needs it most. That is why we design them together.</p>
+    </div>
+    <div id="disc" class="disc"></div>
+  </div>
+</section>
+
+<section class="band night" id="sectors">
+  <div class="wrap sec-grid">
+    <div class="head rv">
+      <h2 data-i="s.t">Trusted where the stakes are highest</h2>
+      <p data-i="s.l">Our experience runs from high-security public buildings to towers, homes and fuel networks across the UAE and the Gulf.</p>
+    </div>
+    <ul id="sec" class="sec-list"></ul>
+  </div>
+</section>
+
+<section class="band paper2" id="experience">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 data-i="e.t">Experience behind the practice</h2>
+      <p data-i="e.l">A selection of projects from our founder's career, from a 36-level tower to residential compounds and national service station networks.</p>
+    </div>
+    <div id="exp" class="exp"></div>
+    <p class="note" data-i="e.n">These projects come from Eng. Ehab's work as Head of Electrical Section at a UAE consultancy. They are listed to show experience and were not delivered by Ehab Consultant.</p>
+  </div>
+</section>
+
+<section class="band paper" id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 data-i="p.t">From first sketch to final test</h2>
+      <p data-i="p.l">One team stays with your project through every stage, so nothing is lost between design and site.</p>
+    </div>
+    <ol id="steps" class="steps"></ol>
+  </div>
+</section>
+
+<section class="band night" id="software">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 data-i="ap.t">Engineering, sharpened by our own software</h2>
+      <p data-i="ap.l">We write Revit add-ins to remove the repetitive steps from our own projects, and publish them on the Autodesk App Store for other engineers. Each app runs inside Revit on your own computer.</p>
+    </div>
+    <div id="apps" class="apps"></div>
+    <div class="ap-foot">
+      <p class="note" data-i="ap.n">Only CAD Block To Family is a real listing here. The other three are sample cards until the real names are added.</p>
+      <a class="btn line" href="https://marketplace.autodesk.com/publisher-profile/03bc8e0b-bfca-457c-b666-085eb7ac9954" target="_blank" rel="noopener" data-i="ap.b">All apps on Autodesk</a>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="founder">
+  <div class="wrap founder">
+    <figure class="portrait rv">
+      <img src="assets/ehab.jpg" width="900" height="1080" alt="Portrait of Eng. Ehab Bkheit">
+    </figure>
+    <div class="f-copy rv">
+      <p class="role" data-i="f.role">Founder and Principal Electrical Engineer</p>
+      <h2 data-i="f.name">Eng. Ehab Bkheit</h2>
+      <p data-i="f.p1">Ehab is an electrical power engineer with more than 24 years in the design, supervision and construction of electrical works across the UAE, Qatar, Saudi Arabia and Egypt. Since 2008 he has led the electrical section of a UAE engineering consultancy, taking projects from concept and design development through tender documents, site supervision, testing and commissioning.</p>
+      <p data-i="f.p2">He works hand in hand with architects, structural engineers, clients and statutory authorities, and he builds his own Revit tools to make design faster, better coordinated and less prone to error.</p>
+      <dl class="creds">
+        <div><dt data-i="f.c1">Education</dt><dd data-i="f.c1v">B.Sc. Electrical Power Engineering, Ain Shams University</dd></div>
+        <div><dt data-i="f.c2">Certification</dt><dd data-i="f.c2v">Autodesk Certified Professional, Revit MEP</dd></div>
+        <div><dt data-i="f.c3">Leadership</dt><dd data-i="f.c3v">Head of Electrical Section, UAE consultancy, since 2008</dd></div>
+        <div><dt data-i="f.c4">Languages</dt><dd data-i="f.c4v">Arabic and English</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band night contact" id="contact">
+  <div class="wrap c-grid">
+    <div class="rv">
+      <h2 data-i="c.t">Let's engineer your next building.</h2>
+      <p class="lead" data-i="c.l">Share the scope and any drawings you have. We will reply with our approach, a programme and a fee proposal.</p>
+      <dl class="cinfo">
+        <div><dt data-i="c.e">Email</dt><dd><a href="mailto:Elec.Eng.Ehab@gmail.com">Elec.Eng.Ehab@gmail.com</a></dd></div>
+        <div><dt data-i="c.of">Office</dt><dd data-i="c.ofv">Abu Dhabi, United Arab Emirates</dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ehab-bkheit" target="_blank" rel="noopener">linkedin.com/in/ehab-bkheit</a></dd></div>
+      </dl>
+    </div>
+    <form id="form" class="form rv" novalidate>
+      <div class="row2">
+        <div><label for="f-name" data-i="fm.n">Your name</label><input id="f-name" name="name" autocomplete="name"></div>
+        <div><label for="f-org" data-i="fm.o">Company</label><input id="f-org" name="company" autocomplete="organization"></div>
+      </div>
+      <label for="f-mail" data-i="fm.e">Email</label>
+      <input id="f-mail" name="email" type="email" autocomplete="email">
+      <label for="f-type" data-i="fm.t">Discipline</label>
+      <select id="f-type" name="type">
+        <option data-i="fm.o1">Electrical</option>
+        <option data-i="fm.o2">ICT</option>
+        <option data-i="fm.o3">Security</option>
+        <option data-i="fm.o4">Low current and audio visual</option>
+        <option data-i="fm.o5">Full electrical package</option>
+        <option data-i="fm.o6">Revit add-ins and support</option>
+      </select>
+      <label for="f-msg" data-i="fm.m">Project details</label>
+      <textarea id="f-msg" name="message" rows="4"></textarea>
+      <button class="btn" type="submit" data-i="fm.s">Send enquiry</button>
+      <p id="f-out" class="out" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<section id="privacy" class="band paper privacy" hidden>
+  <div class="wrap narrow">
+    <a class="back" href="#home" data-i="pv.back">Back to home</a>
+    <article id="pv-en" lang="en" dir="ltr">
+      <h1>Privacy Policy</h1>
+      <p><b>Ehab M.A Bkheit, Revit and MEP software</b><br>Effective date: 12 December 2026</p>
+      <h2>1. Who this policy covers</h2>
+      <p>This policy explains how Ehab M.A Bkheit ("I", "we", "us"), an electrical and MEP engineer and software developer, handles information in connection with the Revit add-ins, tools and related services we publish. It applies to all of our current and future apps, whether you get them from the Autodesk App Store, from this website or from any other store.</p>
+      <h2>2. The short version</h2>
+      <ul><li>Our apps run on your own computer, inside Autodesk Revit.</li><li>We do not collect, upload or sell your Revit models, drawings or project data.</li><li>We only receive personal information when you buy or activate a paid app, or when you contact us for support.</li><li>We never sell your information or use it for advertising.</li></ul>
+      <h2>3. Information we may handle</h2>
+      <ul>
+        <li><b>Your models and project files:</b> our apps read and change your Revit model only on your computer, to do the task you asked for. This data is not sent to us.</li>
+        <li><b>Purchase and license details:</b> when you buy or activate a paid app, the store you bought it from (for example, Autodesk) processes your order and may confirm your license with us. This can include your store account ID, name, email address and order details.</li>
+        <li><b>Basic technical information:</b> if an app connects to the internet, for example to check a license or look for updates, normal technical details such as your IP address, app version and Revit version may be sent as part of that connection.</li>
+        <li><b>Local license files:</b> some apps may keep a small license or settings file on your computer so they can work offline. It stays on your computer.</li>
+        <li><b>Information you send us:</b> when you contact us for support, we receive what you choose to send, such as your name, email address, screenshots or error logs.</li>
+      </ul>
+      <h2>4. Stores and other third-party services</h2>
+      <p>When you buy an app through the Autodesk App Store or another store, that store handles your payment and account under its own privacy policy. We only receive the information the store shares with publishers to deliver, activate and support your license. Please read the store's own privacy policy for how it handles your data.</p>
+      <h2>5. How we use information</h2>
+      <p>We use information only to:</p>
+      <ul><li>deliver and activate the licenses you bought;</li><li>answer your support requests;</li><li>fix problems and improve our apps;</li><li>meet our legal obligations.</li></ul>
+      <h2>6. Sharing</h2>
+      <p>We do not sell, rent or trade your information. We share it only with services we need to run our work (such as the app store or our email provider), or when the law requires it.</p>
+      <h2>7. Storage and security</h2>
+      <p>We keep support emails for as long as needed to help you, and license records for as long as your license is active or as long as the store requires. We take reasonable steps to protect your information, but no method of storage or transfer is completely secure.</p>
+      <h2>8. Your choices and rights</h2>
+      <p>You can ask us to tell you what information we hold about you, to correct it, or to delete it, and you can withdraw any consent you gave. Send your request to the email below and we will reply within 30 days. Information held by a store such as Autodesk must be requested from that store.</p>
+      <h2>9. Children</h2>
+      <p>Our apps are professional engineering software and are not intended for children under 16. We do not knowingly collect information from children.</p>
+      <h2>10. This website and other sites</h2>
+      <p>This website is hosted by a third-party provider, which may record basic technical data about visits under its own privacy policy. We do not add advertising or tracking of our own. Links to other websites are covered by those websites' own policies.</p>
+      <h2>11. Changes to this policy</h2>
+      <p>We may update this policy from time to time. When we do, we will change the effective date at the top of this page, and we will post a notice here for any important change.</p>
+      <h2>12. Contact</h2>
+      <p>Ehab M.A Bkheit<br>Email: Elec.Eng.Ehab@gmail.com</p>
+    </article>
+    <article id="pv-ar" lang="ar" dir="rtl" hidden>
+      <h1>سياسة الخصوصية</h1>
+      <p><b>إيهاب م. أ. بخيت، برامج الريفيت (Revit) وأنظمة الكهروميكانيك (MEP)</b><br>تاريخ السريان: 12 ديسمبر 2026</p>
+      <h2>1. على من تنطبق هذه السياسة</h2>
+      <p>توضح هذه السياسة كيف يتعامل إيهاب م. أ. بخيت، المهندس الكهربائي ومهندس الأنظمة الكهروميكانيكية ومطور البرامج، مع المعلومات المرتبطة بالإضافات والأدوات والخدمات التي ينشرها لبرنامج الريفيت (Revit add-ins). وتنطبق على كل تطبيقاتنا الحالية والمستقبلية، سواء حصلت عليها من متجر تطبيقات أوتوديسك (Autodesk App Store) أو من هذا الموقع أو من أي متجر آخر.</p>
+      <h2>2. باختصار</h2>
+      <ul><li>تعمل تطبيقاتنا على جهازك أنت، داخل برنامج الريفيت.</li><li>لا نجمع ملفات مشاريعك أو رسوماتك أو نماذج الريفيت ولا نرفعها ولا نبيعها.</li><li>لا تصلنا معلومات شخصية إلا عند شراء تطبيق مدفوع أو تفعيله، أو عندما تتواصل معنا لطلب الدعم.</li><li>لا نبيع معلوماتك أبدًا ولا نستخدمها في الإعلانات.</li></ul>
+      <h2>3. المعلومات التي قد نتعامل معها</h2>
+      <ul>
+        <li><b>نماذجك وملفات مشاريعك:</b> تقرأ تطبيقاتنا نموذج الريفيت وتعدّله على جهازك فقط، لتنفيذ المهمة التي طلبتها، ولا تُرسَل هذه البيانات إلينا.</li>
+        <li><b>بيانات الشراء والترخيص:</b> عند شراء تطبيق مدفوع أو تفعيله، يعالج المتجر الذي اشتريت منه (مثل أوتوديسك) طلبك، وقد يؤكد لنا صلاحية ترخيصك (license). وقد يشمل ذلك رقم حسابك في المتجر واسمك وبريدك الإلكتروني وتفاصيل الطلب.</li>
+        <li><b>معلومات تقنية أساسية:</b> إذا اتصل التطبيق بالإنترنت، مثلًا للتحقق من الترخيص أو البحث عن تحديثات، فقد تُرسَل معلومات تقنية عادية ضمن هذا الاتصال، مثل عنوان الإنترنت الخاص بجهازك (IP address) وإصدار التطبيق وإصدار الريفيت.</li>
+        <li><b>ملفات الترخيص المحلية:</b> قد تحفظ بعض التطبيقات ملفًا صغيرًا للترخيص أو للإعدادات على جهازك حتى تعمل دون اتصال بالإنترنت، ويبقى هذا الملف على جهازك.</li>
+        <li><b>المعلومات التي ترسلها إلينا:</b> عندما تتواصل معنا لطلب الدعم، تصلنا المعلومات التي تختار إرسالها، مثل اسمك وبريدك الإلكتروني وصور الشاشة أو سجلات الأخطاء.</li>
+      </ul>
+      <h2>4. المتاجر والخدمات الخارجية</h2>
+      <p>عندما تشتري تطبيقًا من متجر أوتوديسك أو أي متجر آخر، فإن ذلك المتجر يتولى الدفع وإدارة حسابك وفق سياسة الخصوصية الخاصة به. ولا يصلنا إلا ما يشاركه المتجر مع الناشرين لتسليم ترخيصك وتفعيله ودعمه. يُرجى قراءة سياسة خصوصية المتجر لمعرفة كيف يتعامل مع بياناتك.</p>
+      <h2>5. كيف نستخدم المعلومات</h2>
+      <p>نستخدم المعلومات فقط من أجل:</p>
+      <ul><li>تسليم التراخيص التي اشتريتها وتفعيلها؛</li><li>الرد على طلبات الدعم؛</li><li>إصلاح المشكلات وتحسين تطبيقاتنا؛</li><li>الالتزام بما يفرضه القانون.</li></ul>
+      <h2>6. مشاركة المعلومات</h2>
+      <p>لا نبيع معلوماتك ولا نؤجرها ولا نتاجر بها. ولا نشاركها إلا مع الخدمات التي نحتاجها لتسيير عملنا (مثل متجر التطبيقات أو مزوّد البريد الإلكتروني)، أو عندما يُلزمنا القانون بذلك.</p>
+      <h2>7. الحفظ والحماية</h2>
+      <p>نحتفظ برسائل الدعم طالما احتجنا إليها لمساعدتك، وبسجلات التراخيص طوال مدة صلاحية ترخيصك أو المدة التي يطلبها المتجر. ونتخذ خطوات معقولة لحماية معلوماتك، لكن لا توجد وسيلة حفظ أو نقل آمنة تمامًا.</p>
+      <h2>8. خياراتك وحقوقك</h2>
+      <p>يمكنك أن تطلب منا معرفة المعلومات التي نحتفظ بها عنك، أو تصحيحها، أو حذفها، ويمكنك سحب أي موافقة سبق أن أعطيتها. أرسل طلبك إلى البريد الإلكتروني أدناه، وسنرد خلال 30 يومًا. أما المعلومات التي يحتفظ بها متجر مثل أوتوديسك فيجب طلبها من ذلك المتجر مباشرة.</p>
+      <h2>9. الأطفال</h2>
+      <p>تطبيقاتنا برامج هندسية احترافية وليست موجّهة للأطفال دون 16 عامًا، ولا نجمع عن قصد أي معلومات من الأطفال.</p>
+      <h2>10. هذا الموقع والمواقع الأخرى</h2>
+      <p>يستضيف هذا الموقعَ مزوّدُ خدمة خارجي، وقد يسجّل بيانات تقنية أساسية عن الزيارات وفق سياسة الخصوصية الخاصة به. ولا نضيف نحن أي إعلانات أو أدوات تتبّع. أما الروابط إلى مواقع أخرى فتخضع لسياسات تلك المواقع.</p>
+      <h2>11. التعديلات على هذه السياسة</h2>
+      <p>قد نحدّث هذه السياسة من وقت لآخر. وعند ذلك نغيّر تاريخ السريان في أعلى الصفحة، وننشر تنبيهًا هنا عند أي تغيير مهم.</p>
+      <h2>12. التواصل</h2>
+      <p>إيهاب م. أ. بخيت<br>البريد الإلكتروني: Elec.Eng.Ehab@gmail.com</p>
+    </article>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="#home"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M42 6H6V42H42V37H11V11H42Z" fill="#c6a46a"/><rect x="11" y="21.5" width="15" height="5" fill="currentColor"/><path d="M33 19l5 5-5 5-5-5z" fill="#e2c899"/></svg><span class="wm"><b><span data-i="brand.a2">Ehab</span> <span class="wm2" data-i="brand.b2">Consultant</span></b><small data-i="brand.sub2">Electrical Engineering</small></span></a>
+      <p data-i="ft.tag">Electrical, ICT, security and low-current engineering. Abu Dhabi, United Arab Emirates.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#disciplines" data-i="nav.svc2">Disciplines</a>
+      <a href="#sectors" data-i="nav.sec2">Sectors</a>
+      <a href="#experience" data-i="nav.exp2">Experience</a>
+      <a href="#software" data-i="nav.apps2">Software</a>
+      <a href="#founder" data-i="nav.about2">Founder</a>
+      <a href="#privacy" data-i="ft.privacy">Privacy policy</a>
+    </nav>
+  </div>
+  <p class="wrap copy"><span>© 2026 Ehab Consultant.</span> <span data-i="ft.rights">All rights reserved.</span></p>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
